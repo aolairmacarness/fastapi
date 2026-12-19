@@ -1,0 +1,15 @@
+# Secrets / environment files
+.env
+.env.*
+!.env.example
+
+# Python caches & virtual environments
+__pycache__/
+*.py[cod]
+py-spy/env/
+
+# Rust build artifacts
+py-spy/target/
+
+# macOS metadata
+.DS_Store
