@@ -13,3 +13,6 @@ py-spy/target/
 
 # macOS metadata
 .DS_Store
+
+# SQLite databases
+*.db
