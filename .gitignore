@@ -16,3 +16,9 @@ py-spy/target/
 
 # SQLite databases
 *.db
+
+# FastShip generated files
+fastship/frontend/node_modules/
+fastship/frontend/.react-router/
+fastship/frontend/build/
+fastship/backend/.venv/
